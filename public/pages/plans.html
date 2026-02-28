@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>计划广场</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <span class="brand">Travel App MVP</span>
+      <a href="/">首页</a>
+      <a href="/pages/plans.html">计划广场</a>
+      <a href="/pages/publish-plan.html">发布计划</a>
+      <a href="/pages/guides.html">攻略广场</a>
+      <a href="/pages/publish-guide.html">发布攻略</a>
+    </nav>
+    <main class="container">
+      <section class="card">
+        <h1>计划广场</h1>
+        <p class="muted">显示当前用户可见的旅行计划，支持申请同行。</p>
+      </section>
+      <section class="card">
+        <ul id="plans"></ul>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/plans.js"></script>
+  </body>
+</html>
