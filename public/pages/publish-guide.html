@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>发布攻略</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <span class="brand">Travel App MVP</span>
+      <a href="/">首页</a>
+      <a href="/pages/plans.html">计划广场</a>
+      <a href="/pages/publish-plan.html">发布计划</a>
+      <a href="/pages/guides.html">攻略广场</a>
+      <a href="/pages/publish-guide.html">发布攻略</a>
+    </nav>
+    <main class="container">
+      <section class="card">
+        <h1>发布游玩攻略</h1>
+        <form id="guideForm">
+          <label>标题</label>
+          <input name="title" required />
+          <label>目的地</label>
+          <input name="destinationName" required />
+          <label>游玩月份</label>
+          <input type="month" name="travelMonth" required />
+          <label>可见性</label>
+          <select name="visibility">
+            <option value="public">公开发布</option>
+            <option value="friends">仅好友</option>
+            <option value="private">私密</option>
+          </select>
+          <label>标签（逗号分隔）</label>
+          <input name="tags" placeholder="徒步,美食" />
+          <label>正文</label>
+          <textarea name="content"></textarea>
+          <button type="submit">发布攻略</button>
+        </form>
+      </section>
+      <section class="card">
+        <h2>我当前可见的攻略</h2>
+        <ul id="guides"></ul>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/guides.js"></script>
+  </body>
+</html>

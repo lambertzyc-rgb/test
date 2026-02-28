@@ -1,0 +1,11 @@
+{
+  "name": "travel-social-app-mvp",
+  "version": "1.0.0",
+  "description": "MVP app for trip planning and travel guide social sharing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  }
+}

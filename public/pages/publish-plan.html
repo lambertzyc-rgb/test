@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>发布计划</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <span class="brand">Travel App MVP</span>
+      <a href="/">首页</a>
+      <a href="/pages/plans.html">计划广场</a>
+      <a href="/pages/publish-plan.html">发布计划</a>
+      <a href="/pages/guides.html">攻略广场</a>
+      <a href="/pages/publish-guide.html">发布攻略</a>
+    </nav>
+    <main class="container">
+      <section class="card">
+        <h1>发布旅行计划</h1>
+        <form id="planForm">
+          <label>标题</label>
+          <input name="title" required />
+          <label>目的地</label>
+          <input name="destinationName" required />
+          <label>开始日期</label>
+          <input type="date" name="startDate" required />
+          <label>结束日期</label>
+          <input type="date" name="endDate" required />
+          <label>人数上限</label>
+          <input type="number" name="recruitLimit" value="4" min="1" />
+          <label>可见性</label>
+          <select name="visibility">
+            <option value="public">公开招募</option>
+            <option value="friends">仅好友</option>
+            <option value="private">私密</option>
+          </select>
+          <label>详情</label>
+          <textarea name="content"></textarea>
+          <button type="submit">发布计划</button>
+        </form>
+      </section>
+      <section class="card">
+        <h2>我当前可见的计划</h2>
+        <ul id="plans"></ul>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/plans.js"></script>
+  </body>
+</html>

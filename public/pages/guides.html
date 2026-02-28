@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>攻略广场</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <span class="brand">Travel App MVP</span>
+      <a href="/">首页</a>
+      <a href="/pages/plans.html">计划广场</a>
+      <a href="/pages/publish-plan.html">发布计划</a>
+      <a href="/pages/guides.html">攻略广场</a>
+      <a href="/pages/publish-guide.html">发布攻略</a>
+    </nav>
+    <main class="container">
+      <section class="card">
+        <h1>攻略广场</h1>
+        <p class="muted">浏览公开/好友可见攻略并点赞收藏。</p>
+      </section>
+      <section class="card">
+        <ul id="guides"></ul>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/guides.js"></script>
+  </body>
+</html>
